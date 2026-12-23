@@ -1,7 +1,7 @@
 # Character Usage Policy
 
 **Document Created:** August 17, 2026  
-**Last Updated:** October 11, 2026
+**Last Updated:** December 23, 2026
 
 ---
 
@@ -17,8 +17,9 @@ This Character Usage Policy ("Policy") governs the use of all original character
 Charecters list affected by this Policy:
 - Novel Rainov, Novel
 - Mia Rainova, Mia
-- Violetta
+- Violetta Harza, Violetta
 - Inferno Novel
+- Adam Naylor
 
 This Policy applies to:
 - All currently existing characters created by the Author
